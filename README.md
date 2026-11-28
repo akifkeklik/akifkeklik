@@ -18,8 +18,8 @@ unavailable.
 
 | | |
 |---|---|
-| **Languages** | Java · Python · TypeScript · JavaScript |
-| **Frameworks** | Spring Boot · Flask · Express · Next.js · Vue 3 |
+| **Languages** | **Java** · Python · TypeScript · JavaScript |
+| **Frameworks** | **Spring Boot** · Flask · Express · Next.js · Vue 3 |
 | **Data and delivery** | PostgreSQL · MySQL · MongoDB · Supabase · Docker · GitHub Actions |
 
 ## Featured projects
