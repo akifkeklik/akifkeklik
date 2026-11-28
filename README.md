@@ -35,7 +35,7 @@ unavailable.
         <li>BigInt money math, tenant isolation on every query</li>
         <li><b>700+ tests</b>, end-to-end and accessibility checks on every pull request</li>
       </ul>
-      <p><a href="https://jeweler-pro.vercel.app"><b>▶ Live demo</b></a> · Vue 3 · Express 5 · MongoDB</p>
+      <p><a href="https://jeweler-pro.vercel.app"><b>▶ Live demo</b></a> · <a href="https://medium.com/@akifkeklik/bir-kuyumcu-y%C3%B6netim-sistemi-geli%C5%9Ftirmek-finansal-do%C4%9Fruluk-veri-tutarl%C4%B1l%C4%B1%C4%9F%C4%B1-ve-ger%C3%A7ek-d%C3%BCnya-0aba9a233717">Article</a> · Vue 3 · Express 5 · MongoDB</p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/akifkeklik/libris"><img src="https://raw.githubusercontent.com/akifkeklik/libris/main/docs/screenshots/home-desktop.png" alt="Libris home page" /></a>
@@ -46,7 +46,7 @@ unavailable.
         <li>Row-level security tested as two readers; Kindle, Readwise and Goodreads import</li>
         <li><b>1,300+ tests</b>, migrations validated on real PostgreSQL in CI</li>
       </ul>
-      <p><a href="https://libris-pink.vercel.app"><b>▶ Live demo</b></a> · Next.js · Flask · Supabase</p>
+      <p><a href="https://libris-pink.vercel.app"><b>▶ Live demo</b></a> · <a href="https://medium.com/@akifkeklik/rag-sistemleri-ger%C3%A7ekte-nas%C4%B1l-%C3%A7al%C4%B1%C5%9F%C4%B1r-5b7fb0436d14">Article</a> · Next.js · Flask · Supabase</p>
     </td>
   </tr>
 </table>
@@ -58,3 +58,11 @@ unavailable.
 | **[hospital-management-system](https://github.com/akifkeklik/hospital-management-system)** · [demo](https://hospital-management-system-rho-flax.vercel.app/) | Patient, doctor and admin workflows in eight languages: appointments, examinations, leave, AI department routing. [Postmortem of a production outage](https://medium.com/@akifkeklik/kod-de%C4%9Fi%C5%9Fmedi%C4%9Fi-halde-site-neden-%C3%A7%C3%B6kt%C3%BC-bir-hastane-randevu-sisteminden-ger%C3%A7ek-dersler-f712205ec386) | Java · Spring Boot · Next.js · MySQL |
 | **[ecommerce-backend](https://github.com/akifkeklik/ecommerce-backend)** | Shop API: cart, discount codes, orders with row-locked stock, payments with refunds, moderated reviews; migrations validated on real PostgreSQL in CI | Java · Spring Boot · PostgreSQL · Flyway |
 | **[weather-forecast-app](https://github.com/akifkeklik/weather-forecast-app)** · [demo](https://weather-forecast-app-gamma-seven.vercel.app) | Current weather and a five-day forecast by city; server-side API key, caching and request coalescing | Next.js · TypeScript |
+
+## Writing
+
+Engineering write-ups on [Medium](https://medium.com/@akifkeklik), in Turkish, each about one of the projects above.
+
+- [Building a jeweller management system: financial accuracy and data consistency](https://medium.com/@akifkeklik/bir-kuyumcu-y%C3%B6netim-sistemi-geli%C5%9Ftirmek-finansal-do%C4%9Fruluk-veri-tutarl%C4%B1l%C4%B1%C4%9F%C4%B1-ve-ger%C3%A7ek-d%C3%BCnya-0aba9a233717) · Jeweler Pro
+- [How RAG systems really work: embeddings, pgvector and AI evaluation](https://medium.com/@akifkeklik/rag-sistemleri-ger%C3%A7ekte-nas%C4%B1l-%C3%A7al%C4%B1%C5%9F%C4%B1r-5b7fb0436d14) · Libris
+- [Why did the site go down when the code had not changed?](https://medium.com/@akifkeklik/kod-de%C4%9Fi%C5%9Fmedi%C4%9Fi-halde-site-neden-%C3%A7%C3%B6kt%C3%BC-bir-hastane-randevu-sisteminden-ger%C3%A7ek-dersler-f712205ec386) A production postmortem · hospital-management-system
