@@ -17,7 +17,6 @@ unavailable.
 **How I work:** no claim without a test, every change through a reviewed pull request, decisions written down.
 
 | | |
-|---|---|
 | **Languages** | **Java** · Python · TypeScript · JavaScript |
 | **Frameworks** | **Spring Boot** · Flask · Express · Next.js · Vue 3 |
 | **Data and delivery** | PostgreSQL · MySQL · MongoDB · Supabase · Docker · GitHub Actions |
