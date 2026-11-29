@@ -2,8 +2,6 @@
 
 # Hi, I'm Akif Keklik 👋
 
-Software Engineer · Backend Development · AI Engineering
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-akifkeklik-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/akifkeklik)
 [![Medium](https://img.shields.io/badge/Medium-articles-000000?logo=medium&logoColor=white)](https://medium.com/@akifkeklik)
 [![DEV.TO](https://img.shields.io/badge/DEV.TO-articles-0A0A0A?logo=devdotto&logoColor=white)](https://dev.to/akifkeklik)
