@@ -18,7 +18,7 @@ unavailable.
 
 <table>
   <tr><td><b>Languages</b></td><td><b>Java</b> · Python </td></tr>
-  <tr><td><b>Frameworks</b></td><td><b>Spring Boot</b> · Express · Next.js · Vue 3</td></tr>
+  <tr><td><b>Frameworks</b></td><td><b>Spring Boot</b> · Next.js · Vue 3</td></tr>
   <tr><td><b>Data and delivery</b></td><td>PostgreSQL · MySQL · Docker · GitHub Actions</td></tr>
 </table>
 
