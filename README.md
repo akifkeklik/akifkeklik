@@ -56,6 +56,7 @@ unavailable.
 | **[hospital-management-system](https://github.com/akifkeklik/hospital-management-system)** · [demo](https://hospital-management-system-rho-flax.vercel.app/) | Patient, doctor and admin workflows in eight languages: appointments, examinations, leave, AI department routing. [Postmortem of a production outage](https://medium.com/@akifkeklik/kod-de%C4%9Fi%C5%9Fmedi%C4%9Fi-halde-site-neden-%C3%A7%C3%B6kt%C3%BC-bir-hastane-randevu-sisteminden-ger%C3%A7ek-dersler-f712205ec386) | Java · Spring Boot · Next.js · MySQL |
 | **[e-commerce](https://github.com/akifkeklik/e-commerce)** · [demo](https://e-commerce-pi-ten-60.vercel.app) | Full-stack shop: Next.js storefront on a Spring Boot API; row-locked stock, discount codes, payments with refunds, moderated reviews; tokens kept in httpOnly cookies | Java · Spring Boot · PostgreSQL · Next.js · TypeScript |
 | **[weather-forecast-app](https://github.com/akifkeklik/weather-forecast-app)** · [demo](https://weather-forecast-app-gamma-seven.vercel.app) | Current weather and a five-day forecast by city; server-side Open-Meteo calls (no API key), caching and request coalescing | Next.js · TypeScript |
+| **[scaled-decimal](https://github.com/akifkeklik/scaled-decimal)** · open-source library | Exact BigInt decimal arithmetic for money, extracted from the Jeweler Pro ledger: strict parsing, seven rounding modes, exact allocation; zero dependencies, CI on Node 18–24 | JavaScript · TypeScript types · node:test |
 
 ## Writing
 
