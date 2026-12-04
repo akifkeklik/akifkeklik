@@ -57,6 +57,8 @@ unavailable.
 | **[e-commerce](https://github.com/akifkeklik/e-commerce)** · [demo](https://e-commerce-pi-ten-60.vercel.app) | Full-stack shop: Next.js storefront on a Spring Boot API; row-locked stock, discount codes, payments with refunds, moderated reviews; tokens kept in httpOnly cookies | Java · Spring Boot · PostgreSQL · Next.js · TypeScript |
 | **[weather-forecast-app](https://github.com/akifkeklik/weather-forecast-app)** · [demo](https://weather-forecast-app-gamma-seven.vercel.app) | Current weather and a five-day forecast by city; server-side Open-Meteo calls (no API key), caching and request coalescing | Next.js · TypeScript |
 | **[scaled-decimal](https://github.com/akifkeklik/scaled-decimal)** · open-source library | Exact BigInt decimal arithmetic for money, extracted from the Jeweler Pro ledger: strict parsing, seven rounding modes, exact allocation; zero dependencies, CI on Node 18–24 | JavaScript · TypeScript types · node:test |
+| **[data-analysis-and-ml](https://github.com/akifkeklik/data-analysis-and-ml)** | Two data projects: Amazon best-seller analysis (2009–2019) with a filterable Streamlit dashboard, and home price prediction comparing a baseline, linear regression and gradient boosting on a held-out test set (test R² 0.90) | Python · pandas · scikit-learn · SciPy · Streamlit |
+| **[voice-interview-assistant](https://github.com/akifkeklik/voice-interview-assistant)** | Real-time Turkish voice assistant for mock AI-engineering interviews: JSON question bank, follow-ups on vague answers, transcript and response-latency logging, scored feedback written by Gemini | Python · ElevenLabs Agents · Gemini · pytest |
 
 ## Writing
 
