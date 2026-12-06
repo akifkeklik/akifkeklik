@@ -15,7 +15,7 @@ unavailable.
 **How I work:** no claim without a test, every change through a reviewed pull request, decisions written down.
 
 <table>
-  <tr><td><b>Languages</b></td><td><b>Java</b> · TypeScript · JavaScript · Python</td></tr>
+  <tr><td><b>Languages</b></td><td><b>Java</b> · Python · Typescript · JavaScript</td></tr>
   <tr><td><b>Frameworks</b></td><td><b>Spring Boot</b> · Next.js · Vue 3 </td></tr>
   <tr><td><b>Data and delivery</b></td><td><b>MySQL</b> · PostgreSQL · Docker · GitHub Actions</td></tr>
 </table>
