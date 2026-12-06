@@ -17,7 +17,7 @@ unavailable.
 <table>
   <tr><td><b>Languages</b></td><td><b>Java</b> · TypeScript · JavaScript · Python</td></tr>
   <tr><td><b>Frameworks</b></td><td><b>Spring Boot</b> · Next.js · Vue 3 </td></tr>
-  <tr><td><b>Data and delivery</b></td><td>MySQL · PostgreSQL · Docker · GitHub Actions</td></tr>
+  <tr><td><b>Data and delivery</b></td><td><b>MySQL</b> · PostgreSQL · Docker · GitHub Actions</td></tr>
 </table>
 
 ## Featured projects
